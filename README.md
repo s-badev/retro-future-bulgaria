@@ -1,5 +1,6 @@
 # 🛰️ Retro Future Bulgaria — Alternative Bulgarian Timeline Explorer
 
+[![Live Demo](https://img.shields.io/badge/LIVE%20DEMO-OPEN%20APP-14b8a6?style=for-the-badge&labelColor=4b5563)](https://retro-future-bulgaria.netlify.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-24292f?style=for-the-badge&logo=github)](#)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Planned-1f2937?style=for-the-badge)](#)
 [![Status](https://img.shields.io/badge/Status-MVP%20%2F%20UI%20v1.6-7c3aed?style=for-the-badge)](#)
@@ -7,10 +8,6 @@
 [![Vanilla JavaScript](https://img.shields.io/badge/Vanilla%20JavaScript-ES%20Modules-f7df1e?style=for-the-badge&logo=javascript&logoColor=000)](#)
 [![CSS3](https://img.shields.io/badge/CSS3-Custom%20UI-1572b6?style=for-the-badge&logo=css3&logoColor=white)](#)
 [![LocalStorage](https://img.shields.io/badge/Storage-LocalStorage-1f2937?style=for-the-badge)](#)
-
----
-
-🔗 **Live Demo:** [https://retro-future-bulgaria.netlify.app/](https://retro-future-bulgaria.netlify.app/)
 
 ---
 
