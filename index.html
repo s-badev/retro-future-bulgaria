@@ -303,6 +303,11 @@ a.fcard:hover { transform: translateY(-3px); } .fcard .art img, .fcard .art svg 
 #screenbeam::before { content: ''; position: absolute; left: var(--x, -50px); top: 0; bottom: 0; width: 3px; background: var(--i); box-shadow: 0 0 40px 18px var(--glow); }
 @media (max-width: 899px) { #screenbeam::before { left: 0; right: 0; width: auto; top: var(--y, -50px); bottom: auto; height: 3px; } }
 
+/* narrow or tall desktop windows: the cover crop would cut the wall map, so it moves above the headline */
+@media (min-width: 900px) and (max-aspect-ratio: 5/4) {
+  .himg { inset: 0 0 auto auto; width: 130vw; aspect-ratio: 16 / 9; -webkit-mask: linear-gradient(transparent, #000 11%, #000 80%, transparent); mask: linear-gradient(transparent, #000 11%, #000 80%, transparent); }
+  .hcopy { padding-top: 55vw; }
+}
 /* responsive */
 @media (min-width: 600px) and (max-width: 899px) { .himg { width: 180vw !important; } .hcopy { padding-top: 76vw !important; } }
 @media (max-width: 899px) {
