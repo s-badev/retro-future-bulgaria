@@ -224,7 +224,7 @@ text.big { font: 800 24px var(--display); fill: var(--i); paint-order: stroke; s
 .bscrim { position: absolute; inset: 0; z-index: 3; background: linear-gradient(0deg, rgba(2, 4, 8, .94), rgba(2, 4, 8, .35) 46%, transparent 72%), linear-gradient(90deg, rgba(2, 4, 8, .6), transparent 60%); }
 .byear { position: absolute; z-index: 3; right: -1vw; top: 6vh; font: 800 clamp(7rem, 30vw, 30rem)/.8 var(--display); letter-spacing: -.06em; color: transparent; -webkit-text-stroke: 1.5px var(--i); opacity: .4; transform: translateY(calc(var(--sy, 0) * 90px)); pointer-events: none; }
 .bcopy { position: relative; z-index: 4; padding: 20vh var(--pad) clamp(34px, 7vh, 72px); max-width: min(1280px, 100%); display: grid; gap: 18px; justify-items: start; }
-.yr { font: 400 15px var(--mono); color: var(--at); }
+.yr { width: fit-content; max-width: 100%; padding: 7px 12px; background: var(--a); color: var(--on); font: 500 15px/1.4 var(--mono); }
 .bcopy h1 { font: 800 clamp(1.6rem, 4.4vw, 4.6rem)/1.02 var(--display); letter-spacing: -.035em; overflow-wrap: break-word; animation: rise 1s var(--ease) .1s both; }
 .bcopy h1.face-serif { font: italic 400 clamp(2rem, 5.6vw, 5.6rem)/1.02 var(--body); letter-spacing: -.02em; }
 .bcopy h1.face-mono { font: 400 clamp(1.5rem, 4.1vw, 4.1rem)/1.1 var(--mono); letter-spacing: -.03em; text-transform: uppercase; }
